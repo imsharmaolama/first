@@ -1,0 +1,10 @@
+# Design skill installs (dev tooling — installed in workspace, not shipped to hosting)
+/.kiro/skills/
+/.kiro/steering/ui-ux-pro-max/data/
+/.kiro/steering/ui-ux-pro-max/scripts/
+**/__pycache__/
+*.pyc
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
